@@ -3,8 +3,6 @@
 Diagrama de clases del sistema **Tienda Web de Productos Frescos con Confirmación por Correo**.
 
 
-## 1. Diagrama de clases de Entidades de Dominio (Modelo de Datos)
-
 ```mermaid
 classDiagram
     class Usuario {
