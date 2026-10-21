@@ -1,0 +1,12 @@
+|**Identificador** | **Nombre** | **Descripción** |
+|------------------|------------|-----------------|
+|  [HU001](https://github.com/Johanx66/proyecto_bot/wiki/HU001) |Registro  e inicio de sesion   |Como usuario quiero registrarme o iniciar sesión en el sistema para poder hacer las funcionalidades de mi rol.|
+|  [HU002](https://github.com/Johanx66/proyecto_bot/wiki/HU002) |Gestionar usuarios y accesos   |Como administrador quiero crear, habilitar o deshabilitar cuentas de usuarios y vendedores para mantener el control de acceso a la plataforma|  
+|  [HU003](https://github.com/Johanx66/proyecto_bot/wiki/HU003) |Aviso de estado       |Como bot quiero tener a disposición los datos del pedido para poder avisarle al cliente el estado de sus compras. |
+|  [HU004](https://github.com/Johanx66/proyecto_bot/wiki/HU004) |Consulta de Estado del Pedido| Como usuario quiero conocer el estado actualizado de un pedido para poder hacer las funcionalidades de mi rol.|
+|  [HU005](https://github.com/Johanx66/proyecto_bot/wiki/HU005) |Gestionar productos del catálogo |Como vendedor quiero crear, editar y eliminar mis productos para mantener actualizado el inventario disponible.|
+|  [HU006](https://github.com/Johanx66/proyecto_bot/wiki/HU006) |Supervisar reportes de llamadas y seguridad| Como administrador quiero consultar el historial de llamadas realizadas por el bot para verificar el correcto funcionamiento de las notificaciones|
+|  [HU007](https://github.com/Johanx66/proyecto_bot/wiki/HU007) |Gestión y Actualización Manual de Pedidos | Como administrador quiero modificar el estado de un pedido o forzar la re-evaluación de una llamada de verificación para resolver incidencias con los clientes.|
+|  [HU008](https://github.com/Johanx66/proyecto_bot/wiki/HU008) |Notificación Automática de Estado por correo / llamada| Como bot quiero efectuar una llamada al número del cliente al generarse una compra para verificar si la transacción fue autorizada
+|  [HU009](https://github.com/Johanx66/proyecto_bot/wiki/HU009) |Realizar compra de productos|Como cliente quiero realizar el pago de mis productos en la tienda web para adquirirlos y generar la orden de pedido|
+|  [HU010](https://github.com/Johanx66/proyecto_bot/wiki/HU010) |Reintentar llamada por falta de respuesta|Como bot quiero reintentar la llamada si el cliente no responde en el primer intento para darle una nueva oportunidad de confirmar su compra.|
