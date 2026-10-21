@@ -5,7 +5,7 @@
 **Última revisión:** 2026
 
 Este documento identifica los riesgos críticos del sistema y las estrategias de mitigación
-aplicadas. Listo para copiar a la **Wiki de GitHub**.
+aplicadas en el proyecto.
 
 ---
 
