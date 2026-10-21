@@ -1,21 +1,20 @@
 ## Contexto del Trabajo
 
 ### Problemática y Relevancia
-El crecimiento del e-commerce ha disparado los fraudes por suplantación de identidad y uso de tarjetas robadas. Los métodos tradicionales como códigos por SMS o correo son vulnerables a hackeos y filtraciones, lo que genera pérdidas económicas para los comercios por devoluciones y desconfianza en los compradores.
+El crecimiento del e-commerce ha disparado los fraudes por suplantación de identidad y uso de tarjetas robadas. Los métodos tradicionales como códigos por SMS son vulnerables a hackeos y filtraciones, lo que genera pérdidas económicas para los comercios por devoluciones y desconfianza en los compradores.
 
 ### Solución Propuesta
-Se desarrollará una plataforma web e-commerce con un sistema de verificación por llamada telefónica automatizada (Voice 2FA). Al realizar una compra, un bot llama de inmediato al cliente para que autorice o cancele el pedido marcando un número en el teclado de su teléfono antes de procesar el envío.
+Se desarrollará una plataforma web e-commerce **monomarca** (un solo vendedor) con un sistema de confirmación de pedidos por **correo electrónico**. Al completar una compra, el sistema envía automáticamente un correo al cliente con un **enlace único** con dos acciones: **autorizar** el pedido o **reportar una compra no autorizada (fraude)**. El estado del pedido se actualiza según la acción elegida.
 
 ### Público Objetivo
 * **Compradores:** Usuarios que buscan protección contra cargos no autorizados en sus tarjetas.
-* **Vendedores:** Comercios que necesitan validar la legitimidad de las compras para evitar pérdidas por fraude.
-* **Administradores:** Personal encargado de monitorear el sistema y revisar alertas de seguridad.
+* **Administradores:** Personal encargado de monitorear el sistema, gestionar pedidos y revisar alertas de seguridad.
 
 ### Funcionalidades Clave
-* **Llamada Automática de Verificación:** Disparo de llamadas al finalizar el pago, con política de reintentos si no hay respuesta.
-* **Confirmación por Teclado:** Procesamiento directo de la respuesta del usuario (presionar **1** para autorizar o **2** para reportar fraude).
-* **Control de Despacho:** Bloqueo de envíos hasta que el pedido pase la validación de voz.
-* **Panel de Auditoría:** Registro e historial completo de llamadas y alertas de seguridad para la administración.
+* **Correo de Confirmación Automática:** Envío de un correo con enlace único al generarse una compra, con expiración configurable del token.
+* **Confirmación por Enlace:** El cliente autoriza el pedido o reporta fraude con un clic desde su correo; el sistema actualiza el estado y el stock en tiempo real.
+* **Control de Despacho:** Bloqueo de envíos hasta que el pedido pase la validación (estado `CONFIRMADO`).
+* **Panel de Pedidos y Alertas:** Gestión de pedidos por estado, despacho y registro de alertas de seguridad por fraude.
 
 ## Grupo de trabajo
 |Miembro | Código | Rol | Tareas|
