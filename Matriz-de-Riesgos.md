@@ -4,8 +4,8 @@
 **Metodología:** Análisis cualitativo (Probabilidad × Impacto)
 **Última revisión:** 2026
 
-Este documento identifica los riesgos críticos del sistema y las estrategias de mitigación
-aplicadas. Listo para copiar a la **Wiki de GitHub**.
+Este documento identifica los riesgos del sistema, las medidas aplicadas y los
+riesgos residuales. Se mantiene junto a la página de la **Wiki de GitHub**.
 
 ---
 
