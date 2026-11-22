@@ -18,6 +18,7 @@
 * [Arquitectura](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Arquitectura)
 * [Matriz de Riesgos](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Matriz-de-Riesgos)
 * [Guia de desarrollo](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Guia-de-desarrollo)
+* [Pruebas manuales](Pruebas-manuales)
 ***
 ## Herramientas
 * [Herramientas](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Herramientas)
