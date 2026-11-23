@@ -3,6 +3,14 @@
 - Aplicación publicada: https://proyectosteeven.dpdns.org
 - Código fuente: https://github.com/Johanx66/Proyecto-tienda-Steeven
 - Instalación y uso: [README del repositorio](https://github.com/Johanx66/Proyecto-tienda-Steeven#puesta-en-marcha)
+- Acceso de prueba: [cliente y administrador](Acceso-de-administrador)
+- Pruebas: [resultados y casos manuales](Pruebas-manuales)
+
+# Entrega del proyecto
+
+- Aplicación publicada: https://proyectosteeven.dpdns.org
+- Código fuente: https://github.com/Johanx66/Proyecto-tienda-Steeven
+- Instalación y uso: [README del repositorio](https://github.com/Johanx66/Proyecto-tienda-Steeven#puesta-en-marcha)
 - Pruebas: [resultados y casos manuales](Pruebas-manuales)
 
 ## Contexto del Trabajo

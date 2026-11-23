@@ -19,6 +19,7 @@
 * [Matriz de Riesgos](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Matriz-de-Riesgos)
 * [Guia de desarrollo](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Guia-de-desarrollo)
 * [Pruebas manuales](Pruebas-manuales)
+* [Acceso de cliente y administrador](Acceso-de-administrador)
 ***
 ## Herramientas
 * [Herramientas](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Herramientas)
