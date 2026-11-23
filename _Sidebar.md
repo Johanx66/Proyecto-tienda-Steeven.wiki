@@ -18,6 +18,7 @@
 * [Arquitectura](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Arquitectura)
 * [Matriz de Riesgos](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Matriz-de-Riesgos)
 * [Guia de desarrollo](https://github.com/Johanx66/Proyecto-tienda-Steeven/wiki/Guia-de-desarrollo)
+* [GCS / SCM](GCS)
 * [Pruebas manuales](Pruebas-manuales)
 * [Acceso de cliente y administrador](Acceso-de-administrador)
 ***

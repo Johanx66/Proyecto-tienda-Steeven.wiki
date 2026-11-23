@@ -5,6 +5,7 @@
 - Instalación y uso: [README del repositorio](https://github.com/Johanx66/Proyecto-tienda-Steeven#puesta-en-marcha)
 - Acceso de prueba: [cliente y administrador](Acceso-de-administrador)
 - Pruebas: [resultados y casos manuales](Pruebas-manuales)
+- Gestión de configuración (GCS/SCM): [plan y control de cambios](GCS)
 
 # Entrega del proyecto
 
