@@ -14,6 +14,10 @@ docker compose exec -T postgres psql -U postgres -d tienda_frescos -f /seed_demo
 
 Esta cuenta solo tiene rol `CLIENTE`, no se crea automáticamente y es para desarrollo local. Omite el comando en producción.
 
+## Pestañas de acceso
+
+Desde la pantalla de inicio de sesión puedes elegir entre las pestañas **Cliente** y **Administrador / vendedor**. Ambas muestran formularios separados; el backend valida el rol para cada acceso.
+
 ## Administrador/vendedor
 
 - Correo inicial: `admin@tiendafrescos.local`
