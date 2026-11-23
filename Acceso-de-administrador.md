@@ -16,9 +16,9 @@ Esta cuenta solo tiene rol `CLIENTE`, no se crea automáticamente y es para desa
 
 ## Pestañas de acceso
 
-Desde la pantalla de inicio de sesión puedes elegir entre las pestañas **Cliente** y **Administrador / vendedor**. Ambas muestran formularios separados; el backend valida el rol para cada acceso.
+Desde la pantalla de inicio de sesión puedes elegir entre las pestañas **Cliente** y **Vendedor**. Ambas muestran formularios separados; el backend valida el rol para cada acceso.
 
-## Administrador/vendedor
+## Vendedor
 
 - Correo inicial: `admin@tiendafrescos.local`
 - Acceso: `/admin/login`
